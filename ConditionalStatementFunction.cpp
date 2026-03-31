@@ -32,4 +32,6 @@ int main() {
     cout << "--- Selamat Datang Mahasiswa Kelas F 2026 ---" << endl;
 
     inputData(berat, tinggi);
+
+    bmi = hitungBMI(berat, tinggi);
 }
