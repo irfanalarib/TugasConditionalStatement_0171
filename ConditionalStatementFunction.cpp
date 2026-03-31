@@ -37,4 +37,8 @@ int main() {
 
     cout << "\n--- Hasil ---" << endl;
     cout << "BMI Anda : " << bmi << endl;
+
+    cout << "Status   : " << cekStatus(bmi) << endl;
+
+    return 0;
 }
