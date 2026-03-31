@@ -30,4 +30,6 @@ int main() {
     float berat, tinggi, bmi;
 
     cout << "--- Selamat Datang Mahasiswa Kelas F 2026 ---" << endl;
+
+    inputData(berat, tinggi);
 }
