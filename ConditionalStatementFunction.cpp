@@ -34,4 +34,7 @@ int main() {
     inputData(berat, tinggi);
 
     bmi = hitungBMI(berat, tinggi);
+
+    cout << "\n--- Hasil ---" << endl;
+    cout << "BMI Anda : " << bmi << endl;
 }
